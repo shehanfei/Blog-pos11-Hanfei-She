@@ -1,0 +1,9 @@
+statement,Cholesky,Sign restrictions
+"P(IP response < 0), h=12",0.8795,0.3265
+"P(IP response < 0), h=24",0.9485,0.3825
+"P(IP response < 0), h=36",0.93875,0.46
+"P(unemployment response > 0), h=12",0.21,0.218
+"P(unemployment response > 0), h=24",0.869,0.2645
+"P(CPI response > 0), h=6  [price puzzle]",0.95,0.017
+"P(CPI response < 0), h=24",0.2985,0.834
+"P(CPI response < 0), h=36",0.48375,0.8205

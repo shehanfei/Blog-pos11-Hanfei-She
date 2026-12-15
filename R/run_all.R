@@ -1,0 +1,6 @@
+# run_all.R -- reproduce everything (about 10-20 minutes)
+library(here)
+source(here("R", "01_data.R"))
+source(here("R", "02_gibbs.R"))
+source(here("R", "03_irf.R"))
+message("Done. Now knit index.Rmd (rmarkdown::render('index.Rmd')).")

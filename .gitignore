@@ -1,0 +1,7 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+results/draws.rds
+*.rds
+.DS_Store
